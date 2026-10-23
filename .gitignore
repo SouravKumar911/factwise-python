@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment secrets
+.env
+
+# Generated databases and application data
+*.sqlite3
+db/*.json
+db/*.db
+
+# Generated exports
+out/*
+
+# IDE files
+.vscode/
+.idea/
